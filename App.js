@@ -1,20 +1,33 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Platform, StyleSheet, Text, View, StatusBar } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { CurrentPrice } from './src/CurrentPrice';
+import { HistoryGraphic } from './src/HistoryGraphic';
+import { QuotationList } from './src/QuotationList';
+import { QuotationItem } from './src/QuotationList/QuotationItem';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={styles.container}>
+
+      <StatusBar style="auto" backgroundColor='#f50d41' barStyle='light-content' />
+
+      <CurrentPrice/>
+
+      <HistoryGraphic/>
+
+      <QuotationList/>
+
+      <QuotationItem/>
+
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#0d0d0d',
     alignItems: 'center',
-    justifyContent: 'center',
+    paddingTop: 40,
   },
 });

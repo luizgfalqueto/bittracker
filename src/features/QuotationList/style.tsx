@@ -8,9 +8,18 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     justifyContent:"space-evenly",
   },
-  buttonQuery: {width: 50,
+  buttonQuery: {
+    width: 50,
     height: 30,
     backgroundColor: "#FEBC10",
+    borderRadius: 50,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  buttonQueryActive: {
+    width: 50,
+    height: 30,
+    backgroundColor: "#f50d41", // Cor de destaque para o ativo
     borderRadius: 50,
     alignItems: "center",
     justifyContent: "center",
@@ -19,7 +28,12 @@ const styles = StyleSheet.create({
     color: "#222222",
     fontWeight: "bold",
     fontSize: 14,
-  }
+  },
+  textButtonQueryActive: {
+    color: "#fff",
+    fontWeight: "bold",
+    fontSize: 14,
+  },
 });
 
 export default styles;

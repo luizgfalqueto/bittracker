@@ -16,6 +16,7 @@ const styles = StyleSheet.create({
     color: "#ffffff",
     fontSize: 16,
     fontWeight: "bold",
+    marginBottom: 10
   },
   logo: {
     width: 70,
